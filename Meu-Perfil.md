@@ -1,1 +1,0 @@
-Eu como usuário do sistema gostaria de ter uma página de perfil,pois quero visualizar meu rendimento nas avaliações e ver como melhorar
