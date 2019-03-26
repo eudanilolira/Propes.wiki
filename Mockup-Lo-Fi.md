@@ -1,5 +1,5 @@
 ## Descrição
-O Mockup foi dívidido em telas que serião de maior interesse para cada tipo de usuário, algumas dessas telas se repetem para diferentes tipos de usuário, porém colocamos para quem seria mais relevante
+O Mockup foi dívidido em telas que seriam de maior interesse para cada tipo de usuário, algumas dessas telas se repetem para diferentes tipos de usuário, porém colocamos para quem seria mais relevante
 
 ## Usuário
 ![](https://media.discordapp.net/attachments/367296523563696130/559901389057163264/login.png)
