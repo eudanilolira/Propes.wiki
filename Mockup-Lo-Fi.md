@@ -17,6 +17,7 @@ O Mockup foi dívidido em telas que serião de maior interesse para cada tipo de
 ![](https://cdn.discordapp.com/attachments/367296523563696130/559901368194826242/testes.png)
 ![](https://cdn.discordapp.com/attachments/367296523563696130/559901379661922324/data_avaliacao.png)
 ![](https://cdn.discordapp.com/attachments/367296523563696130/559901390638546946/dados_avaliacao.png)
+![](https://media.discordapp.net/attachments/367296523563696130/559901382338019328/adicionar_atleta.png)
 
 
 
