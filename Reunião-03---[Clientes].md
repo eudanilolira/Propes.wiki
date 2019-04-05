@@ -15,7 +15,7 @@
 ## Tópicos Discutidos
 
 **1. Confirmar entendimento dos requisitos**
- - Nessa reunião nós conversamos com mais Stakeholders, com isso conseguimos entender ainda mais o problema na visão de outras pessoas. Com isso confirmamos o entendimento do problema 
+ - Nessa reunião nós conversamos com mais Stakeholders, com isso conseguimos entender ainda mais o problema na visão de outras pessoas. Com isso confirmamos o entendimento do problema. 
 
 **2. Validação do Mockup**
  - Discutimos sobre as funcionalidades do sistema e como seriam as telas. Os clientes se mostraram bastante empolgados com a discussão das telas e deram várias sugestões que serão consideradas pelo time de implementação. Não tivemos oportunidade de mostrar o mockup feito, porém conseguimos conversar sobre como eles desejavam a disposição das funcionalidades no aplicativo.
