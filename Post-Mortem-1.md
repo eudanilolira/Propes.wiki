@@ -53,3 +53,4 @@
 ## Revisado por
 - Danilo da Rocha Lira Araújo
 - Leonardo de Oliveira Lima
+- Gabriel Estevam Longuinhos
