@@ -28,7 +28,7 @@
 | **#4** | Validação do Mockup Lo-Fi | Danilo e Leonardo |
 | **#5** | Criação da funcionalidade de Login | Danilo |
 | **#6** | Escrever o Postmortem  | Danilo |
-| **#7** | Reuniões com os clientes | Danilo|
+| **#7** | Reuniões com os clientes | Danilo, Gabriel e Leonardo|
 
 ## O que está planejado para a próxima iteração
 | # |**Atividade** | **Responsável** | 
