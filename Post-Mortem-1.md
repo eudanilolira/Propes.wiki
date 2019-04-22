@@ -11,13 +11,12 @@
 | **#3** | Criação do Mockup Lo-Fi | Ivan |
 | **#4** | Validação do Mockup Lo-Fi | Danilo e Leonardo |
 | **#5** | Criação da funcionalidade de Login | Danilo |
-| **#6** | Criação da funcionalidade de Cadastro | Gabriel |
-| **#7** | Criação das telas de Login do aplicativo | Ivan |
-| **#8** | Criação dos Testes Iniciais | Leonardo |
-| **#9** | Adição de Histórias de Usuários | Danilo, Leonardo e Ivan |
-| **#10**| Realização do Product Backlog | Todos |
-| **#11**| Escrever o Postmortem | Danilo |
-| **#12**| Reuniões com os clientes para validação de requisitos | Danilo e Leonardo |
+| **#6** | Criação das telas de Login do aplicativo | Ivan |
+| **#7** | Criação dos Testes Iniciais | Leonardo |
+| **#8** | Adição de Histórias de Usuários | Danilo, Leonardo e Ivan |
+| **#9**| Realização do Product Backlog | Todos |
+| **#10**| Escrever o Postmortem | Danilo |
+| **#11**| Reuniões com os clientes para validação de requisitos | Danilo e Leonardo |
 
 ## O que foi feito 
 | # |**Atividade** | **Executor** |
@@ -29,6 +28,7 @@
 | **#5** | Criação da funcionalidade de Login | Danilo |
 | **#6** | Escrever o Postmortem  | Danilo |
 | **#7** | Reuniões com os clientes | Danilo, Gabriel e Leonardo|
+| **#8** | Criação da funcionalidade de Cadastro | Gabriel |
 
 ## O que está planejado para a próxima iteração
 | # |**Atividade** | **Responsável** | 
