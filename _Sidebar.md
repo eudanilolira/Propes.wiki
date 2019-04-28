@@ -6,4 +6,4 @@
 - [Reuniões [Equipe]](https://github.com/DaniloLira/Propes/wiki/Reuni%C3%B5es-%5BEquipe%5D)
 - [Post Mortems](https://github.com/DaniloLira/Propes/wiki/Post-Mortems)
 - [Lo-fi Mockup](https://github.com/DaniloLira/Propes/wiki/Mockup-Lo-Fi) 
-- [Hi-fi Mockup]()
+- [Hi-fi Mockup](https://github.com/DaniloLira/Propes/wiki/Mockup-Hi-fi)
