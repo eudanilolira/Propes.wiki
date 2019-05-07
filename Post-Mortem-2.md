@@ -40,7 +40,7 @@
 | **#3** | Criação da identidade visual da aplicação| Leonardo e Danilo |
 | **#4** | Adicionar histórico de avaliações de um atleta| Danilo e Gabriel |
 | **#5** | Modificar nível de usuário para Administração do sistema| Danilo |
-
+| **#6** | Continuação dos testes|Leonardo |
 ## O que aprendemos
 | # |**Conhecimento** | 
 |---|--------------| 
