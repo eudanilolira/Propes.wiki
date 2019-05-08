@@ -14,7 +14,7 @@
 | **#6** | Criar tela de perfil do usuário | Ivan |
 | **#7** | Criar filtro para busca de atletas| Gabriel |
 | **#8** | Criar método de recuperação de senha | Ivan |
-| **#9** | Criar testes cucumber | Leonardo |
+| **#9** | Começar testes com cucumber | Leonardo |
 | **#10**| Criar formulário da avaliação | Ivan |
 | **#11**| Lista de avaliações do atleta | Danilo |
 | **#12**| Deploy | Ivan |
@@ -29,7 +29,7 @@
 | **#5** | Adicionar 2 novas histórias de usuário | Danilo e Leonardo |
 | **#6** | Criar tela de perfil do usuário | Danilo |
 | **#7** | Criar filtro para busca de atletas| Gabriel |
-| **#8** | Criar testes cucumber | Leonardo |
+| **#8** | Criação de cenarios de algumas Uh's| Leonardo |
 | **#9** | Criar formulário da avaliação | Ivan e Gabriel |
 
 ## O que está planejado para a próxima iteração
@@ -51,3 +51,4 @@
 
 ## Revisado por
 - Danilo da Rocha Lira Araújo
+- Leonardo de Oliveira Lima
