@@ -1,5 +1,5 @@
-| # |**Título** | **História** | **Dificuldade** |
-|---|-----------|--------------|-----------------|
+| # |**Título** | **História** |
+|---|-----------|--------------|
 | **#1** | Visualização facilitada | Como **avaliador**, eu gostaria de visualizar os resultados de testes através de diferentes tipos de gráficos|
 | **#2** | Analisar atletas | Como **técnico/avaliador**, eu gostaria de ver os resultados dos meus atletas , para ter uma noção do desempenho do meu time
 | **#3** | Cadastro no aplicativo | Como **usuário**, eu gostaria de me cadastrar no aplicativo, para realizar testes e ver seus resultados 
