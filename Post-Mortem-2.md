@@ -28,9 +28,16 @@
 | **#4** | Criação da tela de login | Danilo |
 | **#5** | Adicionar 2 novas histórias de usuário | Danilo e Leonardo |
 | **#6** | Criar tela de perfil do usuário | Danilo |
-| **#7** | Criar filtro para busca de atletas| Gabriel |
-| **#8** | Criação de cenarios de algumas Uh's| Leonardo |
-| **#9** | Criar formulário da avaliação | Ivan e Gabriel |
+| **#8** | Criação de cenarios de algumas Histórias de Usuário| Leonardo |
+| **#9** | Criar formulário de avaliações | Ivan e Gabriel |
+
+## O que não foi feito 
+| # |**Atividade** | 
+|---|--------------|
+| **#1** | Criar filtro para busca de atletas |
+| **#2** | Deploy |
+| **#3** | Criar formulário de avaliações |
+| **#4** | Lista de avaliações do atleta |
 
 ## O que está planejado para a próxima iteração
 | # |**Atividade** | **Responsável** | 
