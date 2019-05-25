@@ -15,7 +15,7 @@ Página com alguns comandos e procedimentos que são frequentemente utilizados, 
 - **rails console** (entrar no modo console do rails)
 - **rails g migration** (cria uma migration que serve para mudar o banco de dados)
 - **rails db:migrate** (executar as migrations feitas)
-
+- **rails db:drop db:create db:migrate** (limpar todo o schema e refazer migrações)
 # Procedimentos
 ## Criar migration
 Quando uma migration é criada você pode editar o que vai acontecer nela. <br>
