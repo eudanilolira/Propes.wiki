@@ -7,3 +7,4 @@
 - [Post Mortems](https://github.com/DaniloLira/Propes/wiki/Post-Mortems)
 - [Lo-fi Mockup](https://github.com/DaniloLira/Propes/wiki/Mockup-Lo-Fi) 
 - [Hi-fi Mockup](https://github.com/DaniloLira/Propes/wiki/Mockup-Hi-fi)
+- [Modelagem ER](https://github.com/DaniloLira/Propes/wiki/Modelo-ER)
