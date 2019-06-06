@@ -34,7 +34,7 @@
 | # |**Atividade** | **Responsável** | 
 |---|--------------|-----------------| 
 | **#1** | Corrigir Bugs de todo o sistema | Danilo|
-| **#2** | Finalizar o MVC | Danilo|
+| **#2** | Finalizar o MVC | Danilo e Gabriel|
 
 ## O que aprendemos
 | # |**Conhecimento** | 
