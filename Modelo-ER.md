@@ -1,1 +1,1 @@
-![](https://media.discordapp.net/attachments/367296523563696130/586159817987719178/Modelagem_ER_v2.png?width=596&height=600)
+![](https://cdn.discordapp.com/attachments/367296523563696130/586346273800454155/unknown.png)
