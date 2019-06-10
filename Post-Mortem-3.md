@@ -13,6 +13,8 @@
 | **#5** | Modificar nível de usuário para Administração do sistema| Danilo |
 | **#6** | Continuação dos testes|Leonardo |
 | **#7** | Criação do Modelo ER | Equipe |
+| **#8** | Criação do GQM | Gabriel e Leonardo |
+
 ## O que foi feito 
 | # |**Atividade** | **Executor** |
 |---|--------------|-----------------|  
@@ -24,6 +26,7 @@
 | **#6** | Criação dos models das avaliações | Gabriel |
 | **#7** | Modificação das telas de visualização de dados dos atletas | Danilo |
 | **#8** | Criação do Modelo ER | Equipe |
+| **#9** | Criação GQM | Gabriel e Leonardo |
 
 ## O que não foi feito 
 | # |**Atividade** | 
