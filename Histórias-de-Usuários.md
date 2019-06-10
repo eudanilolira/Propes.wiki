@@ -12,3 +12,4 @@
 | **#10**| Acesso Offline | Eu como **usuário** gostaria de acessar o aplicativo sem a necessidade de acesso à rede 
 | **#11**| Registro de Atividades | Eu como **avaliador** gostaria de acessar o que foi feito em um determinada data
 | **#12**| Adicionar mídia | Eu como **avaliador** gostaria de adicionar fotos e vídeos para os testes e identificação dos atletas
+| **#13**| Visualizar Gráficos | Eu **como** avaliador **gostaria** de visualizar gráficos de cada avaliação **para** visualizar o avanço do atleta naquele ponto.
