@@ -12,7 +12,7 @@
 | **#4** | Adicionar histórico de avaliações de um atleta| Danilo e Gabriel |
 | **#5** | Modificar nível de usuário para Administração do sistema| Danilo |
 | **#6** | Continuação dos testes|Leonardo |
-
+| **#7** | Criação do Modelo ER | Equipe |
 ## O que foi feito 
 | # |**Atividade** | **Executor** |
 |---|--------------|-----------------|  
@@ -20,9 +20,10 @@
 | **#2** | Criar formulário de avaliações| Danilo |
 | **#3** | Lista de avaliações do atleta | Danilo |
 | **#4** | Criação da identidade visual da aplicação| Leonardo e Danilo |
-| **#5** | Continuação dos testes|Leonardo |
+| **#5** | Continuação dos testes | Leonardo |
 | **#6** | Criação dos models das avaliações | Gabriel |
 | **#7** | Modificação das telas de visualização de dados dos atletas | Danilo |
+| **#8** | Criação do Modelo ER | Equipe |
 
 ## O que não foi feito 
 | # |**Atividade** | 
