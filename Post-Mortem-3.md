@@ -35,6 +35,7 @@
 |---|--------------|-----------------| 
 | **#1** | Corrigir Bugs de todo o sistema | Danilo|
 | **#2** | Finalizar o MVC | Danilo e Gabriel|
+| **#3** | finalizar os teste TDD e BDD|Leonardo|
 
 ## O que aprendemos
 | # |**Conhecimento** | 
