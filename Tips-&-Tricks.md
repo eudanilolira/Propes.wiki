@@ -8,7 +8,7 @@ Página com alguns comandos e procedimentos que são frequentemente utilizados, 
 - **git add .** (adiciona arquivos para o commit)
 - **git commit -m** *"Mensagem"* (adiciona as mudanças adicionadas ao repositório)
 - **git push** (envia para o repositório remoto as alterações feitas no commit)
-
+- **git rm -r --cached <nome do arquivo>**(remove determinado arquivos do versionamento, a partir de então são ignorados)
 ## Rails
 - **rails g controller** *NomeCammelCasePlurals* (criação de um controlador)
 - **rails g model** *NomeCammelCaseSingular* (criação de um model)
