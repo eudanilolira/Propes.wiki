@@ -31,6 +31,7 @@
 | **#8** | Corrigir telas dos formulários| Danilo |
 | **#9** | Continuar e finalizar desenvolvimento dos testes| Leonardo|
 | **#10** | Adicionar níveis de usuário | Danilo |
+| **#11** | Criar página de Edit do atletas | Danilo |
 
 ## O que não foi feito 
 | # |**Atividade** | 
