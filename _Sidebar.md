@@ -1,4 +1,4 @@
-![Logo](https://github.com/DaniloLira/Propes/blob/Danilo/assets/logo.png)
+![Logo](https://cdn.discordapp.com/attachments/367296523563696130/590693407958237184/logo.png)
 ---
 - [Home](https://github.com/DaniloLira/Propes/wiki)
 - [Histórias de Usuários](https://github.com/DaniloLira/Propes/wiki/Hist%C3%B3rias-de-Usu%C3%A1rios)
