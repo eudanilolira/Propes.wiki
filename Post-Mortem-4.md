@@ -17,6 +17,7 @@
 | **#9** | Editar cor das avaliações a partir de seu resultado | Danilo |
 | **#10** | Adicionar foto no atleta | Danilo |
 | **#11** | Correção dos models | Gabriel |
+| **#12** | Screencast do projeto | Equipe |
 
 ## O que foi feito 
 | # |**Atividade** | **Executor** |
@@ -32,6 +33,7 @@
 | **#9** | Continuar e finalizar desenvolvimento dos testes| Leonardo|
 | **#10** | Adicionar níveis de usuário | Danilo |
 | **#11** | Criar página de Edit do atletas | Danilo |
+| **#12** | Screencast do projeto | Equipe |
 
 ## O que não foi feito 
 | # |**Atividade** | 
@@ -44,7 +46,7 @@
 |---|--------------| 
 | **#1** | Utilização do CanCan | 
 | **#2** | Prestar mais atenção no conteúdo entregável e sua forma |
-| **#3** | Comunicação do Javascript com o backend| 
+| **#3** | Comunicação do Javascript com o backend | 
 
 ## Revisado por
 - Danilo da Rocha Lira Araújo
