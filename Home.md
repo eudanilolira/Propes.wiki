@@ -38,4 +38,4 @@ O Lacaf (Laboratório de cinesiologia e avaliação funcional) necessitava de um
 * [Leonardo de Oliveira Lima](https://github.com/Leolimamack) (Desenvolvedor e Tester)
 
 # Acesso
-O site pode ser acessado através do link: http://propes-app.herokuapp.com/
+[Acessar aplicação](http://propes-app.herokuapp.com/)
